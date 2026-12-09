@@ -45,7 +45,7 @@ public class JwtRequestFilter extends OncePerRequestFilter {
                     && SecurityContextHolder.getContext().getAuthentication() == null) {
                 //Carregar os detalhes do usuario a partir do nome do usuário
                 UserDetails userDetails =
-                        userDetailsService.carregadorDadosUsuarios(username, token);
+                        userDetailsService.carregadorDadosUsuarios(username, authorizationHeader);
                 //valida o token JWT
                 if (jwtUtil.validateToken(token, username)) {
                     //Cria um objeto de autenticação com as informaçoes de usuário

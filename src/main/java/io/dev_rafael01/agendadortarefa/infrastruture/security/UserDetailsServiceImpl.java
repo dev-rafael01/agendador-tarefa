@@ -1,15 +1,10 @@
 package io.dev_rafael01.agendadortarefa.infrastruture.security;
 
-
-
-
 import io.dev_rafael01.agendadortarefa.business.dtos.UsuarioDTO;
 import io.dev_rafael01.agendadortarefa.infrastruture.security.client.UsuarioClient;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.core.userdetails.User;
 import org.springframework.security.core.userdetails.UserDetails;
-import org.springframework.security.core.userdetails.UserDetailsService;
-import org.springframework.security.core.userdetails.UsernameNotFoundException;
 import org.springframework.stereotype.Service;
 
 @Service
